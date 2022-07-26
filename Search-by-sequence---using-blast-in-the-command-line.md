@@ -42,15 +42,15 @@ In the script above, we are using blastn, but you can change it to blastx or bla
 
 Here is what we are doing in each line of the script above:
 1. We give the nickname to our fasta file.
-2. We give the nickname to the database we are blasting against (blastx and blastp need peptide databases, so use either ${nr_db} or ${uniprot_db}, while blastn uses nucleotide databases, so you need either ${nt_db} or ${amaryllidaceae}).
+2. We give the nickname to the database we are blasting against (blastx and blastp need peptide databases, so use either `${nr_db}` or `${uniprot_db}`, while blastn uses nucleotide databases, so you need either `${nt_db}` or `${amaryllidaceae}`).
 3. We specify the maximum number of hits to return for each sequence in our fasta file (here I decided to see a maximum of 10 hits).
 4. We specifies the type of output (here the columns will be separated by tabs, so it will be easy to read the file with excel).
-5. The last line tells the computer to print the result to the ${myResult} file.
+5. The last line tells the computer to print the result to the `${myResult}` file.
 
 ## The script
 
 Here is an example of how to do blastn with the Amaryllidaceae database. You should copy the script below (use the button at the top right corner of the script block) and past it in a text editor (notepad or the like, do not use MS Word). Note:
-- Here my file is called `myFasta.fasta` and I saved it in my ${HOME} folder, so you need to replace the first line below with the actual name and location of your file.
+- Here my file is called `myFasta.fasta` and I saved it in my `${HOME}` folder, so you need to replace the first line below with the actual name and location of your file.
 
 ```
 nt_db=/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nt # the nucleotide database
