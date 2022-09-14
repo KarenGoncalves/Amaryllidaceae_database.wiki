@@ -74,7 +74,7 @@ Replace **_word_** below with the word you want:
 
 Put the acronym between `^` and `_`:
 
-```grep 'word' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv | grep '^La_'```
+```grep 'word' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv | grep '^Leaes_'```
 
 ### Save search into file 
 
@@ -87,8 +87,12 @@ Follow the steps at the bottom of the page
 ## Using `grep` to search the annotation files
 
 The annotation files are stored in the project folder for the account `def-desgagne`:
-- Complete annotation file (includes that may not be well supported in the assembly, use with care): `$HOME/projects/def-desgagne/amaryllidaceaeData/annotation_amaryllidaceae.tsv`
-- Filtered annotation file (higher confidence sequences): `$HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv`
+- Complete annotation files (includes all annotation info on all predicted transcripts for each species in the database): 
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/annotation_amaryllidaceae.tsv`
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/annotation_amaryllidoideae.tsv`
+- Filtered annotation file (only includes predicted transcripts which had a transmembrane domain OR had a hit against Pfam database OR against Uniprot Swissprot database): 
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotation_amaryllidaceae.tsv`
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotation_amaryllidoideae.tsv`
 
 Files that end in .tsv are basically excell sheets. If you want to know what they look like, just copy the script below and paste on the server:
 
@@ -107,49 +111,43 @@ grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidacea
 
 This will print to the screen all the transcripts for which the word "methyltransferase" is present in any of the annotation sources.
 
-The gene and transcript IDs all start with two letters that indicate the species from which they come: 
-
-|Species|Acronyms|
-|:------|:-------|
-|_Leucojum aestivum_|`La`|
-|_Narcissus papyraceus_|`Np`|
-|_Narcissus spp._ King Alfred|`NKa`|
+The gene and transcript IDs all start with an acronym indicating from which species they come from (check the table above).
  
  So, if you are only interested in methyltransferases from, let's say _L. aestivum_, you need to filter the result you got earlier:
  
 ```
-grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv | grep '^La_'
+grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv | grep '^Leaes_'
 ```
  
  Now that you were able to get what you wanted, save the result into a file in your home folder:
  
 ```
-grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv > $HOME/La_methyltransferases.tsv
+grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv  | grep '^Leaes_' > $HOME/Leaes_methyltransferases.tsv
 ```
  
  ## Get the transcript or gene IDs and use them to get the sequences
  
- Working with the result of the methyltransferase search ($HOME/La_methyltransferases.tsv) use the code below to get the IDs:
+ Working with the result of the methyltransferase search ($HOME/Leaes_methyltransferases.tsv) use the code below to get the IDs:
  - Gene IDs: 
  ```
- awk '{print $1}' $HOME/La_methyltransferases.tsv > $HOME/La_methyltransferases_geneIDs.tsv
+ awk '{print $1}' $HOME/Leaes_methyltransferases.tsv > $HOME/Leaes_methyltransferases_geneIDs.tsv
  ```
  - Transcript IDs: 
  ```
- awk '{print $2}' $HOME/La_methyltransferases.tsv > $HOME/La_methyltransferases_transcriptIDs.tsv
+ awk '{print $2}' $HOME/Leaes_methyltransferases.tsv > $HOME/Leaes_methyltransferases_transcriptIDs.tsv
  ```
 
-Awk is another software and we use it to search for the first ($1) or second ($2) column, which contains the gene and transcript IDs respectively. 
+Awk is another software and we use it to search for the first ($1) or second ($2) column, which contains the gene and transcript IDs, respectively. 
 
 With this new file we can get the sequences for the transcripts (if we use the gene IDs, we will get all the transcripts for that gene):
 
 - Gene IDs: 
 ```
-grep -A 1 -f $HOME/La_methyltransferases_geneIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/amaryllidaceae.fasta > $HOME/La_methyltransferases.fasta
+grep -A 1 -f $HOME/Leaes_methyltransferases.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/amaryllidaceae.fasta > $HOME/Leaes_methyltransferases.fasta
 ```
 - Transcript IDs: 
 ```
-grep -A 1 -f $HOME/La_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/amaryllidaceae.fasta > $HOME/La_methyltransferases.fasta
+grep -A 1 -f $HOME/Leaes_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/amaryllidaceae.fasta > $HOME/Leaes_methyltransferases.fasta
 ```
 
 ## Downloading the files from the server
