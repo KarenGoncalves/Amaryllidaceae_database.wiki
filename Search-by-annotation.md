@@ -1,6 +1,6 @@
 To search a transcript ID by its annotation you will use in the command line something similar to `Ctrl + F` when you search texts elsewhere. 
 
-The command for this is explained in the [glossary](https://github.com/KarenGoncalves/Amaryllidaceae_database#readme): `grep`.
+The command for this is explained in the [glossary](https://github.com/KarenGoncalves/Amaryllidaceae_database/wiki/Glossary-of-commands): [`grep`](https://github.com/KarenGoncalves/Amaryllidaceae_database/wiki/Glossary-of-commands#grep).
 
 ## Summary of commands to use
 
