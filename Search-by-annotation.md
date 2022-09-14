@@ -18,11 +18,59 @@ Replace **_word_** below with the word you want:
 
 ### Filter result to get specific species
 
-|Species|Acronyms|
-|:------|:-------|
-|_Leucojum aestivum_|`La`|
-|_Narcissus papyraceus_|`Np`|
-|_Narcissus spp._ King Alfred|`NKa`|
+| Species | Acronym |
+|:--------|:--------|
+|_Agapanthus africanus_ | Agafr|
+|_Agapanthus praecox orientalis_ | Agpror|
+|_Allium cyathophorum_ | Alcya|
+|_Allium cyathophorum var. farreri_ | Alcyfa|
+|_Allium hirtifolium_ | Alhir|
+|_Allium mairei_ | Almai|
+|_Allium mongolicum_ | Almon|
+|_Allium przewalskianum_ | Alprz|
+|_Allium schoenoprasum_ | Alsch|
+|_Allium spicatum_ | Alspi|
+|_Allium tetraploideum_ | Altet|
+|_Allium victorialis_ | Alvic|
+|_Allium victorialis var. listera_ | Alvili|
+|_Allium ampeloprasum_ | Alamp|
+|_Allium angulosum_ | Alang|
+|_Allium ascalonicum_ | Alasc|
+|_Allium cepa var. aggregatum_ | Alceag|
+|_Allium cepa_ | Alcep|
+|_Allium chinense_ | Alchi|
+|_Allium commutatum_ | Alcom|
+|_Allium ericetorum_ | Aleri|
+|_Allium fistulosum_ | Alfis|
+|_Allium macrostemon_ | Almac|
+|_Allium nutans_ | Alnut|
+|_Allium sativum_ | Alsat|
+|_Allium tuberosum_ | Altub|
+|_Allium ursinum_ | Alurs|
+|_Amaryllis belladonna_ | Ambel|
+|_Clivia miniata_ | Clmin|
+|_Crinum jagus_ | Crjag|
+|_Galanthus elwesii_ | Gaelw|
+|_Galanthus sp._ | Gasp|
+|_Hippeastrum x hybridum_ | Hihyb|
+|_Leucojum aestivum_ | Leaes|
+|_Lycoris aurea_ | Lyaur|
+|_Lycoris longituba_ | Lylon|
+|_Lycoris radiata_ | Lyrad|
+|_Lycoris sprengeri_ | Lyspr|
+|_Narcissus aff. pseudonarcissus_ | Naafps|
+|_Narcissus papyraceus_ | Napap|
+|_Narcissus pseudonarcissus cv. King Alfred_ | NapsKA|
+|_Narcissus tazetta_ | Nataz|
+|_Narcissus viridiflorus_ | Navir|
+|_Phycella chilensis_ | Phchi|
+|_Phycella aff. cyrtanthoides_ | Phcyr|
+|_Traubia modesta_ | Trmod|
+|_Tulbaghia violacea_ | Tuvio|
+|_Zephyranthes candida_ | Zecan|
+|_Zephyranthes treatiae_ | Zetre|
+
+
 
 Put the acronym between `^` and `_`:
 
