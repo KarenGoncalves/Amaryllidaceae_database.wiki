@@ -18,58 +18,57 @@ Replace **_word_** below with the word you want:
 
 ### Filter result to get specific species
 
-| Species | Acronym |
-|:--------|:--------|
-|_Agapanthus africanus_ | Agafr|
-|_Agapanthus praecox orientalis_ | Agpror|
-|_Allium cyathophorum_ | Alcya|
-|_Allium cyathophorum var. farreri_ | Alcyfa|
-|_Allium hirtifolium_ | Alhir|
-|_Allium mairei_ | Almai|
-|_Allium mongolicum_ | Almon|
-|_Allium przewalskianum_ | Alprz|
-|_Allium schoenoprasum_ | Alsch|
-|_Allium spicatum_ | Alspi|
-|_Allium tetraploideum_ | Altet|
-|_Allium victorialis_ | Alvic|
-|_Allium victorialis var. listera_ | Alvili|
-|_Allium ampeloprasum_ | Alamp|
-|_Allium angulosum_ | Alang|
-|_Allium ascalonicum_ | Alasc|
-|_Allium cepa var. aggregatum_ | Alceag|
-|_Allium cepa_ | Alcep|
-|_Allium chinense_ | Alchi|
-|_Allium commutatum_ | Alcom|
-|_Allium ericetorum_ | Aleri|
-|_Allium fistulosum_ | Alfis|
-|_Allium macrostemon_ | Almac|
-|_Allium nutans_ | Alnut|
-|_Allium sativum_ | Alsat|
-|_Allium tuberosum_ | Altub|
-|_Allium ursinum_ | Alurs|
-|_Amaryllis belladonna_ | Ambel|
-|_Clivia miniata_ | Clmin|
-|_Crinum jagus_ | Crjag|
-|_Galanthus elwesii_ | Gaelw|
-|_Galanthus sp._ | Gasp|
-|_Hippeastrum x hybridum_ | Hihyb|
-|_Leucojum aestivum_ | Leaes|
-|_Lycoris aurea_ | Lyaur|
-|_Lycoris longituba_ | Lylon|
-|_Lycoris radiata_ | Lyrad|
-|_Lycoris sprengeri_ | Lyspr|
-|_Narcissus aff. pseudonarcissus_ | Naafps|
-|_Narcissus papyraceus_ | Napap|
-|_Narcissus pseudonarcissus cv. King Alfred_ | NapsKA|
-|_Narcissus tazetta_ | Nataz|
-|_Narcissus viridiflorus_ | Navir|
-|_Phycella chilensis_ | Phchi|
-|_Phycella aff. cyrtanthoides_ | Phcyr|
-|_Traubia modesta_ | Trmod|
-|_Tulbaghia violacea_ | Tuvio|
-|_Zephyranthes candida_ | Zecan|
-|_Zephyranthes treatiae_ | Zetre|
-
+| Species | Acronym | In database |Subfamily|
+|:--------|:--------|:------------|:--------|
+|_Agapanthus africanus_ | Agafr| Yes|Agapanthoideae|
+|_Agapanthus praecox_ subsp. _orientalis_ | Agpror| Yes|Agapanthoideae|
+|_Allium cyathophorum_ | Alcya|Not yet|Allioideae|
+|_Allium cyathophorum_ var. _farreri_ | Alcyfa|Not yet|Allioideae|
+|_Allium hirtifolium_ | Alhir|Not yet|Allioideae|
+|_Allium mairei_ | Almai|Not yet|Allioideae|
+|_Allium mongolicum_ | Almon|Not yet|Allioideae|
+|_Allium przewalskianum_ | Alprz|Not yet|Allioideae|
+|_Allium schoenoprasum_ | Alsch|Not yet|Allioideae|
+|_Allium spicatum_| Alspi|Not yet|Allioideae|
+|_Allium tetraploideum_ | Altet|Not yet|Allioideae|
+|_Allium victorialis_ | Alvic|Not yet|Allioideae|
+|_Allium victorialis var. listera_ | Alvili|Not yet|Allioideae|
+|_Allium ampeloprasum_ | Alamp| Yes|Allioideae|
+|_Allium angulosum_ | Alang| Yes|Allioideae|
+|_Allium ascalonicum_ | Alasc| Yes|Allioideae|
+|_Allium cepa_ var. _aggregatum_ | Alceag| Yes|Allioideae|
+|_Allium cepa_ | Alcep| Yes|Allioideae|
+|_Allium chinense_ | Alchi| Yes|Allioideae|
+|_Allium commutatum_ | Alcom| Yes|Allioideae|
+|_Allium ericetorum_ | Aleri| Yes|Allioideae|
+|_Allium fistulosum_ | Alfis| Yes|Allioideae|
+|_Allium macrostemon_ | Almac| Yes|Allioideae|
+|_Allium nutans_ | Alnut| Yes|Allioideae|
+|_Allium sativum_ | Alsat| Yes|Allioideae|
+|_Allium tuberosum_ | Altub| Yes|Allioideae|
+|_Allium ursinum_ | Alurs| Yes|Allioideae|
+|_Amaryllis belladonna_ | Ambel| Yes| Amaryllidoideae|
+|_Clivia miniata_ | Clmin|Not yet| Amaryllidoideae|
+|_Crinum jagus_ | Crjag|Not yet | Amaryllidoideae|
+|_Galanthus elwesii_ | Gaelw| Yes| Amaryllidoideae|
+|_Galanthus sp._ | Gasp| Yes| Amaryllidoideae|
+|_Hippeastrum_ x _hybridum_ | Hihyb| Yes| Amaryllidoideae|
+|_Leucojum aestivum_ | Leaes| Yes| Amaryllidoideae|
+|_Lycoris aurea_ | Lyaur|Not yet | Amaryllidoideae|
+|_Lycoris longituba_ | Lylon|Not yet | Amaryllidoideae|
+|_Lycoris radiata_ | Lyrad| Yes| Amaryllidoideae|
+|_Lycoris sprengeri_ | Lyspr| Yes| Amaryllidoideae|
+|_Narcissus_ aff. _pseudonarcissus_ | Naafps| Yes| Amaryllidoideae|
+|_Narcissus papyraceus_ | Napap|Not yet| Amaryllidoideae|
+|_Narcissus pseudonarcissus_ cv. King Alfred | NapsKA| Yes| Amaryllidoideae|
+|_Narcissus tazetta_ | Nataz| Yes| Amaryllidoideae|
+|_Narcissus viridiflorus_ | Navir| Yes| Amaryllidoideae|
+|_Phycella chilensis_ | Phchi| Yes| Amaryllidoideae|
+|_Phycella_ aff. _cyrtanthoides_ | Phcyr| Yes| Amaryllidoideae|
+|_Traubia modesta_ | Trmod| Yes| Amaryllidoideae|
+|_Tulbaghia violacea_ | Tuvio| Yes|Allioideae|
+|_Zephyranthes candida_ | Zecan| Yes| Amaryllidoideae|
+|_Zephyranthes treatiae_ | Zetre| Yes| Amaryllidoideae|
 
 
 Put the acronym between `^` and `_`:
