@@ -15,8 +15,10 @@ Where:
 - `${mySequence}` is the path to your fasta file
 - `${database}` is the path to the database, it can be either:
   - NCBI nucleotide database: `/cvmfs/bio.data.computecanada.ca/content/databases/Core/blast_dbs/2022_03_23/nt`
-  - Amaryllidaceae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae`
-  - Amaryllidoideae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae`
+  - Amaryllidaceae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered`
+  - Amaryllidoideae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae_filtered`
+  - Amaryllidaceae database (with potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_all`
+  - Amaryllidoideae database (with potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae_all`
 - max_hsps indicates the number of alignments to keep for each query sequence. Here I put 8, but feel free to change it.
 - evalue indicates the maximum evalue a hit can have to appear in your results. Remember, the higher this value, the higher the number of bad hits you allow
 - `oufmt` is the output format (check other options for output format **_[here](https://www.ncbi.nlm.nih.gov/books/NBK279684/table/appendices.T.options_common_to_all_blast/)_**):
