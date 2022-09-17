@@ -6,25 +6,25 @@ The command for this is explained in the [glossary](https://github.com/KarenGonc
 
 ### Take a quick peak at the annotation files:
 ```
-head $HOME/projects/def-desgagne/amaryllidaceaeData/annotation_amaryllidaceae.tsv
-head $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv
+head $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_unfilteredAnnotation.tsv
+head $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv
 ```
 
 ### Search for transcripts with specific annotation
 
 Replace **_word_** below with the word you want:
 
-```grep 'word' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv```
+```grep 'word' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv```
 
 ### Filter result to get specific species
 
 Check the species that are in the database by looking at the wiki Home page. There you will find the acronym used to identify each species. Put the acronym between `^` and `_`:
 
-```grep 'word' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv | grep '^Leaes_'```
+```grep 'word' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv | grep '^Leaes_'```
 
 ### Save search into file 
 
-```grep 'word' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv > $HOME/myResult.tsv```
+```grep 'word' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv > $HOME/myResult.tsv```
 
 ### Downloading the files
 
@@ -34,17 +34,17 @@ Follow the steps at the bottom of the page
 
 The annotation files are stored in the project folder for the account `def-desgagne`:
 - Complete annotation files (includes all annotation info on all predicted transcripts for each species in the database): 
-    * `$HOME/projects/def-desgagne/amaryllidaceaeData/annotation_amaryllidaceae.tsv`
-    * `$HOME/projects/def-desgagne/amaryllidaceaeData/annotation_amaryllidoideae.tsv`
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_unfilteredAnnotation.tsv`
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidoideae_unfilteredAnnotation.tsv`
 - Filtered annotation file (only includes predicted transcripts which had a transmembrane domain OR had a hit against Pfam database OR against Uniprot Swissprot database): 
-    * `$HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotation_amaryllidaceae.tsv`
-    * `$HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotation_amaryllidoideae.tsv`
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv`
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidoideae_cleanAnnotation.tsv`
 
 Files that end in .tsv are basically excell sheets. If you want to know what they look like, just copy the script below and paste on the server:
 
 ```
-head $HOME/projects/def-desgagne/amaryllidaceaeData/annotation_amaryllidaceae.tsv
-head $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv
+head $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_unfilteredAnnotation.tsv
+head $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv
 ```
 
 These files contain one line for each transcript, including the gene and transcript IDs, the result of blast searches against different databases, GO term annotations (based on the blast result), etc. If there is no result for the annotation, the slot reserved for it will contain a `.`.
@@ -52,7 +52,7 @@ These files contain one line for each transcript, including the gene and transcr
 If you want to look for, say, methyltransferases in the filtered annotation file, you must copy the script below and paste on the server:
 
 ```
-grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv
+grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv
 ```
 
 This will print to the screen all the transcripts for which the word "methyltransferase" is present in any of the annotation sources.
@@ -62,13 +62,13 @@ The gene and transcript IDs all start with an acronym indicating from which spec
  So, if you are only interested in methyltransferases from, let's say _L. aestivum_, you need to filter the result you got earlier:
  
 ```
-grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv | grep '^Leaes_'
+grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv | grep '^Leaes_'
 ```
  
  Now that you were able to get what you wanted, save the result into a file in your home folder:
  
 ```
-grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/filteredAnnotationAmaryllidaceae.tsv  | grep '^Leaes_' > $HOME/Leaes_methyltransferases.tsv
+grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_cleanAnnotation.tsv  | grep '^Leaes_' > $HOME/Leaes_methyltransferases.tsv
 ```
  
  ## Get the transcript or gene IDs and use them to get the sequences
@@ -89,11 +89,11 @@ With this new file we can get the sequences for the transcripts (if we use the g
 
 - Gene IDs: 
 ```
-grep -A 1 -f $HOME/Leaes_methyltransferases.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/amaryllidaceae.fasta > $HOME/Leaes_methyltransferases.fasta
+grep -A 1 -f $HOME/Leaes_methyltransferases_geneIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered.fasta > $HOME/Leaes_methyltransferases.fasta
 ```
 - Transcript IDs: 
 ```
-grep -A 1 -f $HOME/Leaes_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/amaryllidaceae.fasta > $HOME/Leaes_methyltransferases.fasta
+grep -A 1 -f $HOME/Leaes_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered.fasta > $HOME/Leaes_methyltransferases.fasta
 ```
 
 ## Downloading the files from the server
