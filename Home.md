@@ -36,7 +36,7 @@ Here are the species that are, or will be, included in the database:
 |_Crinum jagus_ | Crjag|Not yet | Amaryllidoideae|
 |_Galanthus elwesii_ | Gaelw| Yes| Amaryllidoideae|
 |_Galanthus sp._ | Gasp| Yes| Amaryllidoideae|
-|_Hippeastrum_ x _hybridum_ | Hihyb| Yes| Amaryllidoideae|
+|_Hippeastrum_ x _hybridum_ | Hihyb| Not yet| Amaryllidoideae|
 |_Leucojum aestivum_ | Leaes| Yes| Amaryllidoideae|
 |_Lycoris aurea_ | Lyaur|Not yet | Amaryllidoideae|
 |_Lycoris longituba_ | Lylon|Not yet | Amaryllidoideae|
