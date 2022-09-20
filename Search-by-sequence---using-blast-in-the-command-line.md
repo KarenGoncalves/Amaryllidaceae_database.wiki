@@ -49,9 +49,9 @@ module load blast+/2.12.0
 cd ${SCRATCH}
 
 srun --account=${account}\
-blastn -query ${mySequence}\
+ blastn -query ${mySequence}\
  -db ${database}\
- -task blastn\ 
+ -task blastn\
  -evalue 0.0001\
  -max_hsps 8\
  -outfmt '7'\
@@ -121,7 +121,7 @@ cd ${SCRATCH}
 ######################################################
 
 srun --account=${account}\
-blastp -query ${mySequence}\
+ blastp -query ${mySequence}\
  -db ${database}\
  -task blastp\
  -max_hsps 8\
@@ -133,7 +133,7 @@ blastp -query ${mySequence}\
 ##### If you have a nucleotide sequence, use blastx #####
 #########################################################
 srun --account=${account}\
-blastx -query ${mySequence}\
+ blastx -query ${mySequence}\
  -db ${database}\
  -task blastx\
  -max_hsps 8\
