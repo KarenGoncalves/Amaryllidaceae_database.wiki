@@ -33,7 +33,7 @@ Follow the steps at the bottom of the page
 ## Using `grep` to search the annotation files
 
 The annotation files are stored in the project folder for the account `def-desgagne`:
-- Complete annotation files (includes all annotation info on all predicted transcripts for each species in the database): 
+- Complete annotation files (includes all annotation info on all predicted transcripts, except those whose best blast hit is not from plants, for each species in the database): 
     * `$HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_unfilteredAnnotation.tsv`
     * `$HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidoideae_unfilteredAnnotation.tsv`
 - *NOT READY YET* - Filtered annotation file (only includes predicted transcripts which had a transmembrane domain OR had a hit against Pfam database OR against Uniprot Swissprot database): 
