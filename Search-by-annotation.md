@@ -30,7 +30,9 @@ Check the species that are in the database by looking at the wiki Home page. The
 
 Follow the steps at the bottom of the page
 
-## Using `grep` to search the annotation files
+## Detailed information on the search
+
+### Using `grep` to search the annotation files
 
 The annotation files are stored in the project folder for the account `def-desgagne`:
 - Complete annotation files (includes all annotation info on all predicted transcripts, except those whose best blast hit is not from plants, for each species in the database): 
@@ -71,7 +73,7 @@ grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidacea
 grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_unfilteredAnnotation.tsv  | grep '^Leaes_' > $HOME/Leaes_methyltransferases.tsv
 ```
  
- ## Get the transcript or gene IDs and use them to get the sequences
+ ### Get the transcript or gene IDs and use them to get the sequences
  
  Working with the result of the methyltransferase search ($HOME/Leaes_methyltransferases.tsv) use the code below to get the IDs:
  - Gene IDs: 
@@ -96,7 +98,7 @@ grep -A 1 -f $HOME/Leaes_methyltransferases_geneIDs.tsv $HOME/projects/def-desga
 grep -A 1 -f $HOME/Leaes_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered.fasta > $HOME/Leaes_methyltransferases.fasta
 ```
 
-## Downloading the files from the server
+### Downloading the files from the server
 
 You will need the exact location of your files in the server to be able to copy them. If you saved them to the same place as in the examples above, follow the steps below. If you saved to a different location, you can get the location by looking at the script you used.
 
