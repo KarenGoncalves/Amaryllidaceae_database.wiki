@@ -6,8 +6,8 @@ Here are the species that are, or will be, included in the database:
 |:--------|:--------|:------------|:--------|
 |_Agapanthus africanus_ | Agafr| Yes|Agapanthoideae|
 |_Agapanthus praecox_ subsp. _orientalis_ | Agpror| Yes|Agapanthoideae|
-|_Allium cyathophorum_ | Alcya|Not yet|Allioideae|
-|_Allium cyathophorum_ var. _farreri_ | Alcyfa|Not yet|Allioideae|
+|_Allium cyathophorum_ | Alcyat|Not yet|Allioideae|
+|_Allium cyathophorum_ var. _farreri_ | Alcyfar|Not yet|Allioideae|
 |_Allium hirtifolium_ | Alhir|Not yet|Allioideae|
 |_Allium mairei_ | Almai|Not yet|Allioideae|
 |_Allium mongolicum_ | Almon|Not yet|Allioideae|
@@ -15,7 +15,7 @@ Here are the species that are, or will be, included in the database:
 |_Allium schoenoprasum_ | Alsch|Not yet|Allioideae|
 |_Allium spicatum_| Alspi|Not yet|Allioideae|
 |_Allium tetraploideum_ | Altet|Not yet|Allioideae|
-|_Allium victorialis_ | Alvic|Not yet|Allioideae|
+|_Allium victorialis_ | Alvict|Not yet|Allioideae|
 |_Allium victorialis var. listera_ | Alvili|Not yet|Allioideae|
 |_Allium ampeloprasum_ | Alamp| Yes|Allioideae|
 |_Allium angulosum_ | Alang| Yes|Allioideae|
