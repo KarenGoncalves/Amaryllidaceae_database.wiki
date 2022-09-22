@@ -18,9 +18,6 @@ Where:
   - Amaryllidaceae databases:
     - Amaryllidaceae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered`
     - Amaryllidoideae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae_filtered`
-    - Not ready yet   
-      - Amaryllidaceae database (with potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_all`
-      - Amaryllidoideae database (with potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae_all`
 - max_hsps indicates the number of alignments to keep for each query sequence. Here I put 8, but feel free to change it.
 - evalue indicates the maximum evalue a hit can have to appear in your results. Remember, the higher this value, the higher the number of bad hits you allow
 - `oufmt` is the output format (check other options for output format **_[here](https://www.ncbi.nlm.nih.gov/books/NBK279684/table/appendices.T.options_common_to_all_blast/)_**):
