@@ -35,7 +35,7 @@ After you log in into the server and copy the fasta sequence into your `$HOME` f
 #########################################################################################
 mySequence=${HOME}/myFasta.fasta
 account=def-desgagne
-database=/project/${account}/amaryllidaceaeData/blast_dbs/Amaryllidaceae
+database=/project/${account}/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered
 
 ########################
 ##### Run the code #####
