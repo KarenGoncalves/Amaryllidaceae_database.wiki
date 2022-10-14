@@ -44,9 +44,7 @@ module load StdEnv/2020 gcc/9.3.0
 module load blast+/2.12.0
 
 cd ${SCRATCH}
-
-srun --account=${account}\
- blastn -query ${mySequence}\
+blastn -query ${mySequence}\
  -db ${database}\
  -task blastn\
  -evalue 0.0001\
@@ -117,8 +115,7 @@ cd ${SCRATCH}
 ##### If you have a protein sequence, use blastp #####
 ######################################################
 
-srun --account=${account}\
- blastp -query ${mySequence}\
+blastp -query ${mySequence}\
  -db ${database}\
  -task blastp\
  -max_hsps 8\
@@ -129,8 +126,7 @@ srun --account=${account}\
 #########################################################
 ##### If you have a nucleotide sequence, use blastx #####
 #########################################################
-srun --account=${account}\
- blastx -query ${mySequence}\
+blastx -query ${mySequence}\
  -db ${database}\
  -task blastx\
  -max_hsps 8\
