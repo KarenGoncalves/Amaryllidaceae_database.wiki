@@ -55,6 +55,12 @@ Prints the first (`head`) or last (`tail`) 10 lines of a file to the screen. If 
 - `head file1`: will print the first 10 lines of file1
 - `head -n 20 file1`: the option `-n` allows you to specify the number of lines you want to be printed
 
+### Edit text file : `nano`
+Software to edit text in the server. Used alone will open an empty file. When you try to close the file (Ctrl + x) will ask if you want to save it and ask for a name for the path where to save it.
+- `nano file1`
+	- Will open file1 for edition. If file1 does not exist, will create it.
+- `nano *`
+	- Will open all text files in the working directory for edition in alphabetic order. Once you close one, the next one is opened.
 ### Search for word in text file : `grep`
 Searches a text in a file
 - `grep "word" file1`: will print to the screen every line of file 1 that contains "word" in it.
@@ -89,14 +95,6 @@ Shows the list of commands you have used in the computer with the date and time 
 
 #### `rmdir`: remove directory: use with the path to a folder to delete it FOREVER (same as `rm`). Only works if the folder is empty.
 
-### Connect to server : `ssh`
-*Secure shell protocol*: will allow you to connect to a server and write commands into it.
-- `ssh user@server.ca`
-	- After asking for the password, will log user to server.ca.
-- `ssh -i myKey.ppk user@server.ca`
-	- The option `-i` means "identity file", ssh will use this file as the password (you need to have it in your local computer and copy it to the server.
-	- To create an identity file (also known as ssh-key) follow the instructions <span style="font-weight: bold; text-decoration: underline">[here](https://docs.alliancecan.ca/wiki/Generating_SSH_keys_in_Windows)</span>
-
 ### syncronize files between your computer and a server : `rsync`
 Will copy files and folders from one location to another. Use it with the path of the files and folders you wish to copy and the path to where you want the copy to be placed. You will be required to put your password with this command.
 - `rsync file1 file2 file3 user@server.ca:/home/user/folder1`
@@ -110,12 +108,13 @@ Will copy files and folders from one location to another. Use it with the path o
 - `rsync -r user@server.ca:/home/user/folder1/ folder1`
 	- This command will copy the contents of /home/user/folder1/ from the server.ca to our local computer in folder1
 
-### Edit text file : `nano`
-Software to edit text in the server. Used alone will open an empty file. When you try to close the file (Ctrl + x) will ask if you want to save it and ask for a name for the path where to save it.
-- `nano file1`
-	- Will open file1 for edition. If file1 does not exist, will create it.
-- `nano *`
-	- Will open all text files in the working directory for edition in alphabetic order. Once you close one, the next one is opened.
+### Connect to server : `ssh`
+*Secure shell protocol*: will allow you to connect to a server and write commands into it.
+- `ssh user@server.ca`
+	- After asking for the password, will log user to server.ca.
+- `ssh -i myKey.ppk user@server.ca`
+	- The option `-i` means "identity file", ssh will use this file as the password (you need to have it in your local computer and copy it to the server.
+	- To create an identity file (also known as ssh-key) follow the instructions <span style="font-weight: bold; text-decoration: underline">[here](https://docs.alliancecan.ca/wiki/Generating_SSH_keys_in_Windows)</span>
 
 ## Commands specific to the server
 
