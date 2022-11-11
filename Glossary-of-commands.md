@@ -95,7 +95,7 @@ Shows the list of commands you have used in the computer with the date and time 
 
 #### `rmdir`: remove directory: use with the path to a folder to delete it FOREVER (same as `rm`). Only works if the folder is empty.
 
-### syncronize files between your computer and a server : `rsync`
+### Syncronize files between your computer and a server : `rsync`
 Will copy files and folders from one location to another. Use it with the path of the files and folders you wish to copy and the path to where you want the copy to be placed. You will be required to put your password with this command.
 - `rsync file1 file2 file3 user@server.ca:/home/user/folder1`
 	- Will copy the files (file1, file2 and file3) which are in the local computer (eg. the user's laptop) to the directory `/home/user/folder1` which is the remote computer accessed as `server.ca`. The `:` separates the remote computer name from the path to the folder of interest. Here, the path to the folder in the remote computer MUST be the absolute path.
