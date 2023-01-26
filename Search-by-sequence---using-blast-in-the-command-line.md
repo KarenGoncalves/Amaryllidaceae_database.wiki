@@ -16,8 +16,8 @@ Where:
 - `${database}` is the path to the database, it can be either:
   - NCBI nucleotide database: `/cvmfs/bio.data.computecanada.ca/content/databases/Core/blast_dbs/2022_03_23/nt`
   - Amaryllidaceae databases:
-    - Amaryllidaceae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered`
-    - Amaryllidoideae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae_filtered`
+    - Amaryllidaceae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae`
+    - Amaryllidoideae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae`
 - max_hsps indicates the number of alignments to keep for each query sequence. Here I put 8, but feel free to change it.
 - evalue indicates the maximum evalue a hit can have to appear in your results. Remember, the higher this value, the higher the number of bad hits you allow
 - `oufmt` is the output format (check other options for output format **_[here](https://www.ncbi.nlm.nih.gov/books/NBK279684/table/appendices.T.options_common_to_all_blast/)_**):
@@ -35,13 +35,12 @@ After you log in into the server and copy the fasta sequence into your `$HOME` f
 #########################################################################################
 mySequence=${HOME}/myFasta.fasta
 account=def-desgagne
-database=/project/${account}/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered
+database=/project/${account}/amaryllidaceaeData/blast_dbs/Amaryllidaceae
 
 ########################
 ##### Run the code #####
 ########################
-module load StdEnv/2020 gcc/9.3.0
-module load blast+/2.12.0
+module load StdEnv/2020 gcc/9.3.0 blast+/2.12.0
 
 cd ${SCRATCH}
 blastn -query ${mySequence}\
@@ -106,8 +105,7 @@ database=/project/${ACCOUNT}/uniprot/uniprot_2022_03
 ##### Run the code #####
 ########################
 
-module load StdEnv/2020 gcc/9.3.0
-module load blast+/2.12.0
+module load StdEnv/2020 gcc/9.3.0 blast+/2.12.0
 
 cd ${SCRATCH}
 
@@ -132,4 +130,4 @@ blastx -query ${mySequence}\
  -max_hsps 8\
  -outfmt '7'\
  > ${HOME}/blastx_result
- ```
+```
