@@ -91,11 +91,11 @@ With this new file we can get the sequences for the transcripts (if we use the g
 
 - Gene IDs: 
 ```
-grep -A 1 -f $HOME/Leaes_methyltransferases_geneIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered_transcriptome.fa > $HOME/Leaes_methyltransferases.fasta
+grep -A 1 -f $HOME/Leaes_methyltransferases_geneIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_transcriptome.fa > $HOME/Leaes_methyltransferases.fasta
 ```
 - Transcript IDs: 
 ```
-grep -A 1 -f $HOME/Leaes_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_filtered_transcriptome.fa > $HOME/Leaes_methyltransferases.fasta
+grep -A 1 -f $HOME/Leaes_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_transcriptome.fa > $HOME/Leaes_methyltransferases.fasta
 ```
 
 ### Downloading the files from the server
