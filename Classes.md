@@ -1,0 +1,1 @@
+[Class 1 - Command line basics](https://karengoncalves.github.io/Amaryllidaceae_database/)
