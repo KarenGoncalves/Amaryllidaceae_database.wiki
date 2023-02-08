@@ -93,6 +93,9 @@ Shows the list of commands you have used in the computer with the date and time 
 - `rm -v *`
 	- Deletes everything in the current folder, except folders, and prints to the screen the files it deleted while doing it.
 
+### Create folders/directories: `mkdir`
+*make directory*: use `mkdir` followed by the name you want to give to the new folder. You can create multiple folders at once by simply separating the names with a space
+
 #### `rmdir`: remove directory: use with the path to a folder to delete it FOREVER (same as `rm`). Only works if the folder is empty.
 
 ### Syncronize files between your computer and a server : `rsync`
