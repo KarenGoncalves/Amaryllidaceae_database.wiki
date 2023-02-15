@@ -6,7 +6,7 @@ To blast against the database, you need to use the following script:
 blastn -query ${mySequence}\
  -db ${database}\
  -task blastn\
- -max_hsps 8\
+ -maxt_target_seqs 10\
  -outfmt '7'\
  > ${myResult}
 ```
@@ -18,7 +18,7 @@ Where:
   - Amaryllidaceae databases:
     - Amaryllidaceae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae`
     - Amaryllidoideae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae`
-- max_hsps indicates the number of alignments to keep for each query sequence. Here I put 8, but feel free to change it.
+- maxt_target_seqs indicates the number of matches to keep for each query sequence. Here I put 10, but feel free to change it or to remove this option, allowing all matches to be saved
 - evalue indicates the maximum evalue a hit can have to appear in your results. Remember, the higher this value, the higher the number of bad hits you allow
 - `oufmt` is the output format (check other options for output format **_[here](https://www.ncbi.nlm.nih.gov/books/NBK279684/table/appendices.T.options_common_to_all_blast/)_**):
   - Format 7 is just a table (with tabs separating the columns) containing the information of each alignment
