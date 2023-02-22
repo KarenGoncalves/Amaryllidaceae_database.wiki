@@ -1,1 +1,1 @@
-[Class 1 - Command line basics](https://karengoncalves.github.io/Amaryllidaceae_database/)
+Links to the classes are [**here**](https://karengoncalves.github.io/Programming_classes/)
