@@ -6,7 +6,7 @@ To blast against the database, you need to use the following script:
 blastn -query ${mySequence}\
  -db ${database}\
  -task blastn\
- -maxt_target_seqs 10\
+ -max_target_seqs 10\
  -outfmt '7'\
  > ${myResult}
 ```
@@ -14,14 +14,14 @@ blastn -query ${mySequence}\
 Where:
 - `${mySequence}` is the path to your fasta file
 - `${database}` is the path to the database, it can be either:
-  - NCBI nucleotide database: `/cvmfs/bio.data.computecanada.ca/content/databases/Core/blast_dbs/2022_03_23/nt`
+  - NCBI nucleotide database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nt`
   - Amaryllidaceae databases:
-    - Amaryllidaceae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae`
-    - Amaryllidoideae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae`
+    - Amaryllidaceae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceae_data/blast_dbs/Amaryllidaceae`
+    - Amaryllidoideae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceae_data/blast_dbs/Amaryllidoideae`
 - maxt_target_seqs indicates the number of matches to keep for each query sequence. Here I put 10, but feel free to change it or to remove this option, allowing all matches to be saved
 - evalue indicates the maximum evalue a hit can have to appear in your results. Remember, the higher this value, the higher the number of bad hits you allow
 - `oufmt` is the output format (check other options for output format **_[here](https://www.ncbi.nlm.nih.gov/books/NBK279684/table/appendices.T.options_common_to_all_blast/)_**):
-  - Format 7 is just a table (with tabs separating the columns) containing the information of each alignment
+  - Format 7 is just a table (with tabs separating the columns) containing the information of each alignment, it also has comments (the lines start with "#") giving the whole name of the query, the number of matches found, and the name of the columns.
 
 ## The script
 
@@ -35,7 +35,7 @@ After you log in into the server and copy the fasta sequence into your `$HOME` f
 #########################################################################################
 mySequence=${HOME}/myFasta.fasta
 account=def-desgagne
-database=/project/${account}/amaryllidaceaeData/blast_dbs/Amaryllidaceae
+database=/project/${account}/amaryllidaceae_data/blast_dbs/Amaryllidaceae
 
 ########################
 ##### Run the code #####
@@ -47,7 +47,7 @@ blastn -query ${mySequence}\
  -db ${database}\
  -task blastn\
  -evalue 0.0001\
- -max_hsps 8\
+ -max_target_seqs 10\
  -outfmt '7'\
  > ${HOME}/blastn_result
  ```
@@ -61,7 +61,7 @@ To blast against the database, you need to use the following script:
 blastx -query ${mySequence}\
  -db ${database}\
  -task blastx\
- -max_hsps 8\
+ -max_target_seqs 10\
  -evalue 0.0001\
  -outfmt '7'\
  > ${myResult}
@@ -70,7 +70,7 @@ blastx -query ${mySequence}\
 blastp -query ${mySequence}\
  -db ${database}\
  -task blastp\
- -max_hsps 8\
+ -max_target_seqs 10\
  -evalue 0.0001\
  -outfmt '7'\
  > ${myResult}
@@ -79,10 +79,10 @@ blastp -query ${mySequence}\
 Where:
 - `${mySequence}` is the path to your fasta file
 - `${database}` is the path to the database, it can be either:
-  - NCBI non-redundant protein database: `/cvmfs/bio.data.computecanada.ca/content/databases/Core/blast_dbs/2022_03_23/nr`
-  - Uniprot/Swissprot peptide database (Release 2022_03): `/project/${ACCOUNT}/uniprot/uniprot_2022_03`
+  - NCBI non-redundant protein database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nr`
+  - Uniprot/Swissprot peptide database (Release 2022_04): `/project/${ACCOUNT}/uniprot/uniprot_2022_04`
     Replace `${ACCOUNT}` with your sponsor account name (def-laboidp, def-desgagne. If you are from Hugo's lab, talk to me to get the files and create a folder for your team)
-- max_hsps indicates the number of alignments to keep for each query sequence. Here I put 8, but feel free to change it.
+- max_target_seqs indicates the number of alignments to keep for each query sequence. Here I put 8, but feel free to change it.
 - evalue indicates the maximum evalue a hit can have to appear in your results. Remember, the higher this value, the higher the number of bad hits you allow
 - `oufmt` is the output format (check other options for output format **_[here](https://www.ncbi.nlm.nih.gov/books/NBK279684/table/appendices.T.options_common_to_all_blast/)_**):
   - Format 7 is just a table (with tabs separating the columns) containing the information of each alignment
@@ -99,7 +99,7 @@ After you log in into the server and copy the fasta sequence into your `$HOME` f
 #########################################################################################
 mySequence=${HOME}/myFasta.fasta
 account=def-desgagne
-database=/project/${ACCOUNT}/uniprot/uniprot_2022_03
+database=/project/${ACCOUNT}/uniprot/uniprot_2022_04
 
 ########################
 ##### Run the code #####
@@ -116,7 +116,7 @@ cd ${SCRATCH}
 blastp -query ${mySequence}\
  -db ${database}\
  -task blastp\
- -max_hsps 8\
+ -max_target_seqs 10\
  -outfmt '7'\
  > ${HOME}/blastp_result
  
@@ -127,7 +127,7 @@ blastp -query ${mySequence}\
 blastx -query ${mySequence}\
  -db ${database}\
  -task blastx\
- -max_hsps 8\
+ -max_target_seqs 10\
  -outfmt '7'\
  > ${HOME}/blastx_result
 ```
