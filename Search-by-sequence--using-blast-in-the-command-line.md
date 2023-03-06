@@ -1,3 +1,18 @@
+# Path to databases
+
+## Public databases
+
+- NCBI nucleotide database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nt`
+- NCBI non-redundant protein database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nr`
+- Uniprot - `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/uniprot_sprot.trinotate_v2.0.pep`
+- Uniprot/Swissprot peptide database (Release 2022_05): 
+    - def-desgagne: `/project/def-desgagne/amaryllidaceaeData/blast_dbs/uniprot/uniprot_2022_05`
+    - def-laboidp: `/project/def-desgagne/amaryllidaceaeData/blastDBs/uniprot/uniprot_2022_05`
+
+## Amaryllidaceae (protein and nucleotide databases have the same name)
+- Amaryllidaceae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae`
+- Amaryllidoideae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae`
+  
 # Blast a nucleotide sequence against nucleotide database
 
 To blast against the database, you need to use the following script:
@@ -13,15 +28,11 @@ blastn -query ${mySequence}\
 
 Where:
 - `${mySequence}` is the path to your fasta file
-- `${database}` is the path to the database, it can be either:
-  - NCBI nucleotide database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nt`
-  - Amaryllidaceae databases:
-    - Amaryllidaceae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceae_data/blast_dbs/Amaryllidaceae`
-    - Amaryllidoideae database (without potentially contaminant sequences): `${HOME}/projects/def-desgagne/amaryllidaceae_data/blast_dbs/Amaryllidoideae`
+- `${database}` is the path to the database (check the path [here](#Path-to-databases))
 - maxt_target_seqs indicates the number of matches to keep for each query sequence. Here I put 10, but feel free to change it or to remove this option, allowing all matches to be saved
 - evalue indicates the maximum evalue a hit can have to appear in your results. Remember, the higher this value, the higher the number of bad hits you allow
 - `oufmt` is the output format (check other options for output format **_[here](https://www.ncbi.nlm.nih.gov/books/NBK279684/table/appendices.T.options_common_to_all_blast/)_**):
-  - Format 7 is just a table (with tabs separating the columns) containing the information of each alignment, it also has comments (the lines start with "#") giving the whole name of the query, the number of matches found, and the name of the columns.
+    - Format 7 is just a table (with tabs separating the columns) containing the information of each alignment, it also has comments (the lines start with "#") giving the whole name of the query, the number of matches found, and the name of the columns.
 
 ## The script
 
@@ -35,7 +46,7 @@ After you log in into the server and copy the fasta sequence into your `$HOME` f
 #########################################################################################
 mySequence=${HOME}/myFasta.fasta
 account=def-desgagne
-database=/project/${account}/amaryllidaceae_data/blast_dbs/Amaryllidaceae
+database=/project/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae
 
 ########################
 ##### Run the code #####
@@ -78,14 +89,11 @@ blastp -query ${mySequence}\
 
 Where:
 - `${mySequence}` is the path to your fasta file
-- `${database}` is the path to the database, it can be either:
-  - NCBI non-redundant protein database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nr`
-  - Uniprot/Swissprot peptide database (Release 2022_04): `/project/${ACCOUNT}/uniprot/uniprot_2022_04`
-    Replace `${ACCOUNT}` with your sponsor account name (def-laboidp, def-desgagne. If you are from Hugo's lab, talk to me to get the files and create a folder for your team)
+- `${database}` is the path to the database (check the path [here](#path-to-databases))
 - max_target_seqs indicates the number of alignments to keep for each query sequence. Here I put 8, but feel free to change it.
 - evalue indicates the maximum evalue a hit can have to appear in your results. Remember, the higher this value, the higher the number of bad hits you allow
 - `oufmt` is the output format (check other options for output format **_[here](https://www.ncbi.nlm.nih.gov/books/NBK279684/table/appendices.T.options_common_to_all_blast/)_**):
-  - Format 7 is just a table (with tabs separating the columns) containing the information of each alignment
+    - Format 7 is just a table (with tabs separating the columns) containing the information of each alignment
   
 ## The script
 
@@ -98,8 +106,8 @@ After you log in into the server and copy the fasta sequence into your `$HOME` f
 ### Replace the text that comes after the "=" in each line by the correct one for you ###
 #########################################################################################
 mySequence=${HOME}/myFasta.fasta
-account=def-desgagne
-database=/project/${ACCOUNT}/uniprot/uniprot_2022_04
+account=def-laboidp
+database=/project/def-laboidp/blastDBs/uniprot/uniprot_2022_05
 
 ########################
 ##### Run the code #####
