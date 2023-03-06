@@ -7,12 +7,22 @@
 - Uniprot - `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/uniprot_sprot.trinotate_v2.0.pep`
 - Uniprot/Swissprot peptide database (Release 2022_05): 
     - def-desgagne: `/project/def-desgagne/amaryllidaceaeData/blast_dbs/uniprot/uniprot_2022_05`
-    - def-laboidp: `/project/def-desgagne/amaryllidaceaeData/blastDBs/uniprot/uniprot_2022_05`
+    - def-laboidp: `/project/def-laboidp/amaryllidaceaeData/blastDBs/uniprot/uniprot_2022_05`
 
-## Amaryllidaceae (protein and nucleotide databases have the same name)
+## Amaryllidaceae (protein and nucleotide databases have the same name) - only for def-desgagne
+
 - Amaryllidaceae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae`
 - Amaryllidoideae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae`
-  
+
+## Algae - only for def-laboidp
+
+- _Chlamydomonas reinhardtii_ v5.6
+    - proteins: `/project/def-laboidp/blastDBs/Chlamy_v5.6/Chlamy_pep`
+    - Coding sequences: `/project/def-laboidp/blastDBs/Chlamy_v5.6/Chlamy_cds`
+- _Phaeodactylum tricornutum_ v3
+    - proteins: `/project/def-laboidp/blastDBs/Pt3_db/pep`
+    - Coding sequences: `/project/def-laboidp/blastDBs/Pt3_db/cds`
+
 # Blast a nucleotide sequence against nucleotide database
 
 To blast against the database, you need to use the following script:
