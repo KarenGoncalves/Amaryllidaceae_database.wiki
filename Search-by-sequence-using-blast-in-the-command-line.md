@@ -11,8 +11,8 @@
 
 ## Amaryllidaceae (protein and nucleotide databases have the same name) - only for def-desgagne
 
-- Amaryllidaceae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae`
-- Amaryllidoideae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidoideae`
+- Amaryllidaceae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/Amaryllidaceae`
+- Amaryllidoideae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/Amaryllidoideae`
 
 ## Algae - only for def-laboidp
 
