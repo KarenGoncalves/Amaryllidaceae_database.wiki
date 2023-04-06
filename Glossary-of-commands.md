@@ -1,3 +1,6 @@
+## Resources
+[Bioinformatics workbook](https://bioinformaticsworkbook.org/list.html#gsc.tab=0)
+
 ## Basic concepts 
 
 Absolute path: includes the root (starts with a "/")
