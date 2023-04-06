@@ -61,13 +61,13 @@ The gene and transcript IDs all start with an acronym indicating from which spec
  So, if you are only interested in methyltransferases from, let's say _L. aestivum_, you need to filter the result you got earlier:
  
 ```
-grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_annotation.tsv | grep '^Leaes_'
+grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidoideae.tsv | grep '^Leaes_'
 ```
  
  Now that you were able to get what you wanted, save the result into a file in your home folder:
  
 ```
-grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/Amaryllidaceae_annotation.tsv  | grep '^Leaes_' > $HOME/Leaes_methyltransferases.tsv
+grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidoideae.tsv  | grep '^Leaes_' > $HOME/Leaes_methyltransferases.tsv
 ```
  
  ### Get the transcript or gene IDs and use them to get the sequences
