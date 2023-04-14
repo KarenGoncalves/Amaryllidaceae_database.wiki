@@ -1,5 +1,18 @@
 ## Resources
-[Bioinformatics workbook](https://bioinformaticsworkbook.org/list.html#gsc.tab=0)
+
+- [Bioinformatics workbook](https://bioinformaticsworkbook.org/list.html#gsc.tab=0)
+- [GNU.org - SED](https://www.gnu.org/software/sed/)
+- [Blast](https://www.ncbi.nlm.nih.gov/books/NBK279684/)
+
+AWK
+ - [GNU.org - AWK](https://www.gnu.org/software/gawk/manual/gawkworkflow/html_node/index.html)
+ - [The Geek stuff - conditions](https://www.thegeekstuff.com/2010/02/awk-conditional-statements/)
+ - [Linux handbook - conditions](https://linuxhandbook.com/awk-if-else/)
+ - [GNU.org - loops](https://www.gnu.org/software/gawk/manual/html_node/For-Statement.html)
+ - [TutorialsPoint - loops](https://www.tutorialspoint.com/awk/awk_loops.htm)
+ - [Linus hint - loops](https://linuxhint.com/for_loop_awk_command/)
+
+
 
 ## Basic concepts 
 
