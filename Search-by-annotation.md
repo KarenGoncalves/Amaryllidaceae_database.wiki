@@ -6,7 +6,7 @@ The command for this is explained in the [glossary](https://github.com/KarenGonc
 
 ### Take a quick peak at the annotation files:
 ```
-head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidaceae.tsv
+head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/allAmaryllidaceae/trinotate_Amaryllidaceae.tsv
 head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidoideae.tsv
 ```
 
@@ -36,13 +36,13 @@ Follow the steps at the bottom of the page
 
 The annotation files are stored in the project folder for the account `def-desgagne`:
 - Filtered annotation file (only includes predicted transcripts which had a transmembrane domain OR had a hit against Pfam database OR against Uniprot Swissprot database): 
-    * `$HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidaceae.tsv`
+    * `$HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/allAmaryllidaceae/trinotate_Amaryllidaceae.tsv`
     * `$HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidoideae.tsv`
 
 Files that end in .tsv are basically excell sheets. If you want to know what they look like, just copy the script below and paste on the server:
 
 ```
-head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidaceae.tsv
+head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/allAmaryllidaceae/trinotate_Amaryllidaceae.tsv
 head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidoideae.tsv
 ```
 
@@ -70,17 +70,17 @@ grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidacea
 grep --ignore-case 'methyltransferase' $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidoideae.tsv  | grep '^Leaes_' > $HOME/Leaes_methyltransferases.tsv
 ```
  
- ### Get the transcript or gene IDs and use them to get the sequences
+### Get the transcript or gene IDs and use them to get the sequences
  
- Working with the result of the methyltransferase search ($HOME/Leaes_methyltransferases.tsv) use the code below to get the IDs:
- - Gene IDs: 
- ```
- awk '{print $1}' $HOME/Leaes_methyltransferases.tsv > $HOME/Leaes_methyltransferases_geneIDs.tsv
- ```
- - Transcript IDs: 
- ```
- awk '{print $2}' $HOME/Leaes_methyltransferases.tsv > $HOME/Leaes_methyltransferases_transcriptIDs.tsv
- ```
+Working with the result of the methyltransferase search ($HOME/Leaes_methyltransferases.tsv) use the code below to get the IDs:
+- Gene IDs: 
+```
+awk '{print $1}' $HOME/Leaes_methyltransferases.tsv > $HOME/Leaes_methyltransferases_geneIDs.tsv
+```
+- Transcript IDs: 
+```
+awk '{print $2}' $HOME/Leaes_methyltransferases.tsv > $HOME/Leaes_methyltransferases_transcriptIDs.tsv
+```
 
 Awk is another software and we use it to search for the first ($1) or second ($2) column, which contains the gene and transcript IDs, respectively. 
 
@@ -88,11 +88,11 @@ With this new file we can get the sequences for the transcripts (if we use the g
 
 - Gene IDs: 
 ```
-grep -A 1 -f $HOME/Leaes_methyltransferases_geneIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_transcriptome.fa --no-group-separator > $HOME/Leaes_methyltransferases.fasta
+grep -A 1 -f $HOME/Leaes_methyltransferases_geneIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/transcriptome_Amaryllidodeae.fa --no-group-separator > $HOME/Leaes_methyltransferases.fasta
 ```
 - Transcript IDs: 
 ```
-grep -A 1 -f $HOME/Leaes_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae_transcriptome.fa --no-group-separator > $HOME/Leaes_methyltransferases.fasta
+grep -A 1 -f $HOME/Leaes_methyltransferases_transcriptIDs.tsv $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/transcriptome_Amaryllidodeae.fa --no-group-separator > $HOME/Leaes_methyltransferases.fasta
 ```
 
 ### Downloading the files from the server
