@@ -8,6 +8,9 @@
 - Uniprot/Swissprot peptide database (Release 2022_05): 
     - def-desgagne: `/project/def-desgagne/amaryllidaceaeData/blast_dbs/uniprot/uniprot_2022_05`
     - def-laboidp: `/project/def-laboidp/amaryllidaceaeData/blastDBs/uniprot/uniprot_2022_05`
+- Uniprot/Swissprot peptide database (Release 2023_01): 
+    - def-desgagne: `/project/def-desgagne/amaryllidaceaeData/blast_dbs/uniprot/uniprot_2023_01`
+    - def-laboidp: `/project/def-laboidp/amaryllidaceaeData/blastDBs/uniprot/uniprot_2023_01`
 
 ## Amaryllidaceae (protein and nucleotide databases have the same name) - only for def-desgagne
 
@@ -28,6 +31,11 @@
 To blast against the database, you need to use the following script:
 
 ```
+blastn -query ${mySequence} -db ${database} -task blastn -max_target_seqs 10 -outfmt '7' > ${myResult}
+
+# You can add \ before pressing enter so you and others can better read your script
+# The script below is exactly the same as the one above
+
 blastn -query ${mySequence}\
  -db ${database}\
  -task blastn\
@@ -48,7 +56,7 @@ Where:
 
 After you log in into the server and copy the fasta sequence into your `$HOME` folder. Copy the script below and paste into the server. Note:
 - Here my file is called `myFasta.fasta`, so you need to replace the first line below with the actual name of your file.
-- Here I am using the filtered database, if you want to use the unfiltered one, replace the path of the database with the one indicated above.
+- Here I am using the Amaryllidoideae database, if you want to use another one, replace the path of the database with the desired one (the path is indicated above).
 
 ```
 #########################################################################################
@@ -56,7 +64,7 @@ After you log in into the server and copy the fasta sequence into your `$HOME` f
 #########################################################################################
 mySequence=${HOME}/myFasta.fasta
 account=def-desgagne
-database=/project/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae
+database=/project/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/Amaryllidoideae
 
 ########################
 ##### Run the code #####
@@ -86,7 +94,10 @@ blastx -query ${mySequence}\
  -evalue 0.0001\
  -outfmt '7'\
  > ${myResult}
- 
+
+# The computer reads the script above as:
+# blastx -query ${mySequence} -db ${database} -task blastx -max_target_seqs 10 -evalue 0.0001 -outfmt '7' > ${myResult}
+
 # If you have a protein sequence, use blastp
 blastp -query ${mySequence}\
  -db ${database}\
@@ -95,6 +106,9 @@ blastp -query ${mySequence}\
  -evalue 0.0001\
  -outfmt '7'\
  > ${myResult}
+
+# The computer reads the script above as:
+# blastp -query ${mySequence} -db ${database} -task blastp -max_target_seqs 10 -evalue 0.0001 -outfmt '7' > ${myResult}
 ```
 
 Where:
