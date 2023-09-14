@@ -31,23 +31,24 @@ Here are the species that are, or will be, included in the database:
 |_Allium tuberosum_ | Altub| Yes|Allioideae|
 |_Allium ursinum_ | Alurs| Yes|Allioideae|
 |_Amaryllis belladonna_ | Ambel| Yes| Amaryllidoideae|
-|_Clivia miniata_ | Clmin|Yes| Amaryllidoideae|
-|_Crinum x powellii_ | Crpow|Yes| Amaryllidoideae|
+|_Clivia miniata var. variegata_ | Clmin|Yes| Amaryllidoideae|
+|_Crinum_ x _powellii_ | Crpow|Yes| Amaryllidoideae|
 |_Galanthus elwesii_ | Gaelw| Yes| Amaryllidoideae|
-|_Galanthus sp._ | Gasp| Yes| Amaryllidoideae|
+|_Galanthus sp._ MBK-2015| Gasp| Yes| Amaryllidoideae|
 |_Hippeastrum_ x _hybridum_ | Hihyb| Yes| Amaryllidoideae|
+|_Hippeastrum_ vittatum_ | Hivit| No| Amaryllidoideae|
 |_Leucojum aestivum_ | Leaes| Yes| Amaryllidoideae|
 |_Lycoris chinensis_ | Lychi|Yes | Amaryllidoideae|
 |_Lycoris longituba_ | Lylon|Yes | Amaryllidoideae|
 |_Lycoris radiata_ | Lyrad| Yes| Amaryllidoideae|
 |_Lycoris sprengeri_ | Lyspr| Yes| Amaryllidoideae|
-|_Narcissus_ aff. _pseudonarcissus_ | Naafps| Yes| Amaryllidoideae|
+|_Narcissus aff. pseudonarcissus_ | Naafps| Yes| Amaryllidoideae|
 |_Narcissus papyraceus_ | Napap|Yes| Amaryllidoideae|
 |_Narcissus pseudonarcissus_ cv. King Alfred | NapsKA| Yes| Amaryllidoideae|
 |_Narcissus tazetta_ | Nataz| Yes| Amaryllidoideae|
 |_Narcissus viridiflorus_ | Navir| Yes| Amaryllidoideae|
-|_Phycella chilensis_ | Phchi| Yes| Amaryllidoideae|
-|_Phycella_ aff. _cyrtanthoides_ | Phcyr| Yes| Amaryllidoideae|
+|_Phycella aff. cyrtanthoides_ | Phcyr| Yes| Amaryllidoideae|
+|_Rhodophiala pratensis_ | Rhpra| Yes| Amaryllidoideae|
 |_Traubia modesta_ | Trmod| Yes| Amaryllidoideae|
 |_Tulbaghia violacea_ | Tuvio| Yes|Allioideae|
 |_Zephyranthes candida_ | Zecan| Yes| Amaryllidoideae|
