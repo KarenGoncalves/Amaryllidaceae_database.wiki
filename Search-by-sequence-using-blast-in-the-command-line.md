@@ -12,12 +12,12 @@
     - def-desgagne: `/project/def-desgagne/amaryllidaceaeData/blast_dbs/uniprot/uniprot_2023_01`
     - def-laboidp: `/project/def-laboidp/amaryllidaceaeData/blastDBs/uniprot/uniprot_2023_01`
 
-## Amaryllidaceae (protein and nucleotide databases have the same name) - only for def-desgagne
+## Amaryllidaceae (protein and nucleotide databases have the same name)
 
 - Amaryllidaceae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/Amaryllidaceae`
 - Amaryllidoideae database: `${HOME}/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/Amaryllidoideae`
 
-## Algae - only for def-laboidp
+## Algae
 
 - _Chlamydomonas reinhardtii_ v5.6
     - proteins: `/project/def-laboidp/blastDBs/Chlamy_v5.6/Chlamy_pep`
