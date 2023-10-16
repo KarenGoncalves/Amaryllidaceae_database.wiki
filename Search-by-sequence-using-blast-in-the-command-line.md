@@ -5,12 +5,7 @@
 - NCBI nucleotide database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nt`
 - NCBI non-redundant protein database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nr`
 - Uniprot - `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/uniprot_sprot.trinotate_v2.0.pep`
-- Uniprot/Swissprot peptide database (Release 2022_05): 
-    - def-desgagne: `/project/def-desgagne/amaryllidaceaeData/blast_dbs/uniprot/uniprot_2022_05`
-    - def-laboidp: `/project/def-laboidp/amaryllidaceaeData/blastDBs/uniprot/uniprot_2022_05`
-- Uniprot/Swissprot peptide database (Release 2023_01): 
-    - def-desgagne: `/project/def-desgagne/amaryllidaceaeData/blast_dbs/uniprot/uniprot_2023_01`
-    - def-laboidp: `/project/def-laboidp/amaryllidaceaeData/blastDBs/uniprot/uniprot_2023_01`
+- Uniprot/Swissprot peptide database (Release 2023_05): `/project/def-laboidp/blastDBs/uniprot/uniprot_2023_05`
 
 ## Amaryllidaceae (protein and nucleotide databases have the same name)
 
