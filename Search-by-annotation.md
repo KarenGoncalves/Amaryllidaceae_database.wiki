@@ -8,6 +8,7 @@ The command for this is explained in the [glossary](https://github.com/KarenGonc
 ```
 head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/allAmaryllidaceae/trinotate_Amaryllidaceae.tsv
 head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/trinotate_Amaryllidoideae.tsv
+head $HOME/projects/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/emapper_Amaryllidoideae.tsv
 ```
 
 ### Search for transcripts with specific annotation
