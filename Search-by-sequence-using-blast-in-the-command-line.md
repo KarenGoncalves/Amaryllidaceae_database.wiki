@@ -5,7 +5,7 @@
 - NCBI nucleotide database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nt`
 - NCBI non-redundant protein database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nr`
 - Uniprot - `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/uniprot_sprot.trinotate_v2.0.pep`
-- Uniprot/Swissprot peptide database (Release 2023_05): `/project/def-laboidp/blastDBs/uniprot/uniprot_2023_05`
+- Uniprot/Swissprot peptide database (Release 2023_05): `/project/def-laboidp/blastDBs/uniprot/uniprot`
 
 ## Amaryllidaceae (protein and nucleotide databases have the same name)
 
@@ -64,7 +64,7 @@ database=/project/def-desgagne/amaryllidaceaeData/blast_dbs/Amaryllidaceae/Amary
 ########################
 ##### Run the code #####
 ########################
-module load StdEnv/2020 gcc/9.3.0 blast+/2.12.0
+module load StdEnv/2020 gcc/9.3.0 blast+
 
 cd ${SCRATCH}
 blastn -query ${mySequence}\
@@ -126,13 +126,13 @@ After you log in into the server and copy the fasta sequence into your `$HOME` f
 #########################################################################################
 mySequence=${HOME}/myFasta.fasta
 account=def-laboidp
-database=/project/def-laboidp/blastDBs/uniprot/uniprot_2022_05
+database=/project/def-laboidp/blastDBs/uniprot/uniprot
 
 ########################
 ##### Run the code #####
 ########################
 
-module load StdEnv/2020 gcc/9.3.0 blast+/2.12.0
+module load StdEnv/2020 gcc/9.3.0 blast+
 
 cd ${SCRATCH}
 
