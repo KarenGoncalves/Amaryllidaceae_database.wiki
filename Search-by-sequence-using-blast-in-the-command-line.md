@@ -2,9 +2,11 @@
 
 ## Public databases
 
-- NCBI nucleotide database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nt`
-- NCBI non-redundant protein database: `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/LATEST/nr`
-- Uniprot - `/cvmfs/soft.mugqic/CentOS6/genomes/blast_db/uniprot_sprot.trinotate_v2.0.pep`
+- NCBI nucleotide database: `/cvmfs/bio.data.computecanada.ca/content/databases/Core/blast_dbs/2022_03_23/nt`
+    - Split in 59 parts - 00 to 58
+- NCBI non-redundant protein database: `/cvmfs/bio.data.computecanada.ca/content/databases/Core/blast_dbs/2022_03_23/nr`
+    - Split in 57 parts - 00 to 56
+- Uniprot - `/cvmfs/bio.data.computecanada.ca/content/databases/Core/blast_dbs/2022_03_23/swissprot`
 - Uniprot/Swissprot peptide database (Release 2023_05): `/project/def-laboidp/blastDBs/uniprot/uniprot`
 
 ## Amaryllidaceae (protein and nucleotide databases have the same name)
