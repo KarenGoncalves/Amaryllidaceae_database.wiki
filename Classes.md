@@ -1,4 +1,4 @@
-Slides of the classes are in [**this website**](https://karengoncalves.github.io/Programming_classes/)
+Slides of the classes are in [**this website**](https://karengoncalves.github.io/Programmingclasses/)
 
 ## Unix/Bash/Terminal
 
